@@ -1,0 +1,6 @@
+{
+  "name": "Finisher Task App",
+  "description": "A high-performance Telegram Mini App with VIP subscriptions, refer-and-earn, and crypto withdrawals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
